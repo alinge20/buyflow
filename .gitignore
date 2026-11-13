@@ -1,0 +1,79 @@
+# General
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*.cache
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Expo/React Native
+.expo/
+frontend/.expo/
+web-build/
+android/
+ios/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local data: never publish development databases or exports
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / JS
+node_modules/
+dist/
+build/
+coverage/
+.parcel-cache/
+.next/
+.nuxt/
+.turbo/
+.cache/
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.tox/
+site/__pycache__/
+
+# Java / JVM
+target/
+.gradle/
+.classpath
+.project
+.settings/
+
+# .NET
+bin/
+obj/
+
+# Others
+*.iml
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.exe
+*.out
+*.app

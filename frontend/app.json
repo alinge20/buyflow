@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "BuyFlow",
+    "slug": "buyflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "buyflow",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "50.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {}
+  }
+}

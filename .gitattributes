@@ -1,0 +1,29 @@
+# Auto normalize text files to LF in repo, convert to CRLF on Windows checkout
+* text=auto eol=lf
+
+# Treat common files as text
+*.md text
+*.txt text
+*.json text
+*.yml text
+*.yaml text
+*.js text
+*.ts text
+*.tsx text
+*.jsx text
+*.css text
+*.scss text
+*.html text
+*.py text
+*.java text
+*.cs text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary

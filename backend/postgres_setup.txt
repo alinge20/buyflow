@@ -1,0 +1,37 @@
+-- Quick Postgres bootstrap for BuyFlow (dev)
+-- Usage: run in psql as a superuser (e.g., postgres)
+
+-- Replace <your_password> with a secure password
+CREATE ROLE buyflow WITH LOGIN PASSWORD '<your_password>';
+
+-- 2) Create database
+CREATE DATABASE buyflow OWNER buyflow ENCODING 'UTF8' TEMPLATE template1;
+
+-- 3) Grant privileges
+GRANT ALL PRIVILEGES ON DATABASE buyflow TO buyflow;
+
+-- 4) Connect and grant on schema (after first connect/migration)
+-- \c buyflow
+-- GRANT ALL ON SCHEMA public TO buyflow;
+-- ALTER SCHEMA public OWNER TO buyflow;
+
+-- 5) Connection URL to put in backend/.env
+-- Option A (default example role/db):
+-- DATABASE_URL=postgresql+psycopg2://buyflow:<your_password>@localhost:5432/buyflow
+
+-- Option B (your local setup with existing superuser and DB):
+-- If your DB name is SpeakUp (mixed case), use it exactly as is:
+-- DATABASE_URL=postgresql+psycopg2://postgres:<your_password>@localhost:5432/SpeakUp
+-- If your DB is lower-case (common on CLI-created DBs):
+-- DATABASE_URL=postgresql+psycopg2://postgres:<your_password>@localhost:5432/speakup
+
+-- 6) Run migrations
+-- cd backend
+-- ..\.venv\Scripts\python.exe -m alembic upgrade head
+
+-- Notes:
+-- - The backend reads DATABASE_URL from backend/.env (pydantic-settings), so update that file accordingly.
+-- - If tables already exist (e.g., you imported postgres_schema.sql), and Alembic errors with
+--   "la relación ... ya existe", you can align the migration state with:
+--     ..\.venv\Scripts\python.exe -m alembic stamp head
+--   This marks the current revision as applied without re-creating tables.

@@ -1,0 +1,26 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+sqlalchemy==2.0.46
+alembic==1.13.1
+# PyMySQL==1.1.0  # No needed for SQLite
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+pydantic[email]==2.6.3
+pydantic-settings==2.2.1
+httpx==0.27.0
+loguru==0.7.2
+structlog==24.1.0
+opentelemetry-sdk==1.24.0
+opentelemetry-instrumentation-fastapi==0.45b0
+redis==5.0.3
+celery==5.3.6
+orjson==3.11.7
+python-dotenv==1.0.1
+pytest==8.1.1
+pytest-asyncio==0.23.6
+pytest-httpx==0.31.0
+mypy==1.8.0
+black==24.2.0
+isort==5.13.2
+bandit==1.7.5
+coverage==7.4.2
