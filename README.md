@@ -1,5 +1,7 @@
 # BuyFlow
 
+[![Validate BuyFlow](https://github.com/alinge20/buyflow/actions/workflows/ci.yml/badge.svg)](https://github.com/alinge20/buyflow/actions/workflows/ci.yml)
+
 Plataforma centralizada para la reventa inteligente de productos en múltiples marketplaces. Monorepo con backend FastAPI y app móvil Expo.
 
 ## Estructura
