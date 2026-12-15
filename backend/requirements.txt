@@ -4,6 +4,7 @@ sqlalchemy==2.0.46
 alembic==1.13.1
 # PyMySQL==1.1.0  # No needed for SQLite
 passlib[bcrypt]==1.7.4
+bcrypt==4.0.1  # compatible con passlib 1.7.4
 python-jose[cryptography]==3.3.0
 pydantic[email]==2.6.3
 pydantic-settings==2.2.1
@@ -24,3 +25,4 @@ black==24.2.0
 isort==5.13.2
 bandit==1.7.5
 coverage==7.4.2
+
